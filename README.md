@@ -8,6 +8,6 @@ src/
  ┗ animalQuiz/
     ┣ components/
     ┃ ┣ Header.js      # 상단 문제 안내 문구 영역
-    ┃ ┣ Board.js       # 8개 단어 출력 영역 (3-3-2 고정 그리드 배치)
+    ┃ ┣ Board.js       # 8개 단어 출력 영역 
     ┃ ┗ Answer.js      # 정답 입력창 및 이동/초기화 버튼 영역
-    ┗ AnimalQuiz.js    # 퀴즈 상태 관리 및 정답 판별 메인 컴포넌트
+    ┗ App.js    # 퀴즈 상태 관리 및 정답 판별 메인 컴포넌트
