@@ -1,2 +1,3 @@
-import App from "./src/App";
-export default App;
+import AnimalQuiz from "./src/AnimalQuiz";
+
+export default AnimalQuiz;
