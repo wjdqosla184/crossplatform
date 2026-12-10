@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components/native';
-
 const BoardContainer = styled.View`
+
   flex: 1;
   width: 100%;
   border-width: 1px;
