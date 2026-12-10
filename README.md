@@ -4,7 +4,7 @@
 
 ### 📁 폴더 및 파일 구조
 ```text
-├── App.js                 # 퀴즈 상태 관리 및 정답 판별 메인 컴포넌트
+├── AnimalQuiz.js                 # 퀴즈 상태 관리 및 정답 판별 메인 컴포넌트
 └── src/
     └── components/
         ├── Header.js      # 상단 문제 안내 문구 영역
