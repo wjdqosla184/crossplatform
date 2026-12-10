@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import { Alert } from 'react-native';
 import styled from 'styled-components/native';
-import Header from './Header';
-import Board from './Board';
-import Answer from './Answer';
+import Header from './components/Header';
+import Board from './components/Board';
+import Answer from './components/Answer';
 
 const ANIMALS = ['사자', '호랑이', '기린', '토끼', '강아지', '고양이', '코끼리', '펭귄'];
 const OTHERS = ['개나리', '사과', '철쭉', '코스모스', '키위', '장미', '바나나', '민들레'];
